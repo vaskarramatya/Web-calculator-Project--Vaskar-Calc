@@ -1,0 +1,109 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Javanese Text", serif;
+    background: #000;
+}
+
+.desktop {
+    width: 1440px;
+    height: 900px;
+    position: relative;
+    overflow: hidden;
+    margin: auto;
+}
+
+.background {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+}
+
+.login-card {
+    width: 420px;
+    height: 450px;
+    position: absolute;
+    left: 510px;
+    top: 181px;
+
+    background: rgba(255, 255, 255, 0.20);
+    border: 1px solid rgba(255, 255, 255, 0.26);
+    border-radius: 64px;
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    padding: 25px 34px;
+}
+
+.login-card h1 {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 400;
+    margin-bottom: 38px;
+}
+
+.input-group {
+    width: 100%;
+    height: 52px;
+    border-bottom: 2px solid black;
+    margin-bottom: 23px;
+}
+
+.input-group input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+
+    font-family: inherit;
+    font-size: 18px;
+    color: black;
+}
+
+.input-group input::placeholder {
+    color: black;
+    opacity: 1;
+}
+
+.forgot-password {
+    display: block;
+    font-size: 13px;
+    color: black;
+    text-decoration: none;
+    margin-top: -13px;
+}
+
+.login-button {
+    width: 100%;
+    height: 41px;
+    margin-top: 32px;
+
+    background: #083264;
+    color: white;
+    border: none;
+
+    font-family: inherit;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.signup {
+    margin-top: 10px;
+    font-size: 15px;
+    color: black;
+}
+
+.signup a {
+    color: black;
+    text-decoration: none;
+}
