@@ -1,45 +1,52 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Page</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vaskar Calc</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <main class="desktop">
-
-        <img src="assets/background.png" alt="Himalayan Mountains" class="background">
-
-        <div class="login-card">
-
-            <h1>Login</h1>
-
-            <form>
-                <div class="input-group">
-                    <input type="email" placeholder="Email Address" required>
-                </div>
-
-                <div class="input-group">
-                    <input type="password" placeholder="Password" required>
-                </div>
-
-                <a href="#" class="forgot-password">Forgot Password?</a>
-
-                <button type="submit" class="login-button">
-                    Login
-                </button>
-
-                <p class="signup">
-                    Don't you have an account? <a href="#">Sign up</a>
-                </p>
-            </form>
-
+  <main class="stage">
+    <section class="calculator" aria-label="Vaskar calculator">
+      <header class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+          <b>+</b>
         </div>
+        <span class="brand-name">VASKAR CALC</span>
+      </header>
 
-    </main>
+      <div class="display-wrap">
+        <output class="display" id="display" aria-live="polite">0</output>
+      </div>
 
+      <div class="separator"></div>
+
+      <div class="keypad" aria-label="Calculator keys">
+        <button class="key" data-number="6">6</button>
+        <button class="key" data-number="7">7</button>
+        <button class="key" data-number="8">8</button>
+        <button class="key" data-number="9">9</button>
+
+        <button class="key" data-number="5">5</button>
+        <button class="key" data-number="4">4</button>
+        <button class="key" data-number="3">3</button>
+        <button class="key" data-number="2">2</button>
+
+        <button class="key" data-number="1">1</button>
+        <button class="key" data-number="0">0</button>
+        <button class="key" data-operator="+">+</button>
+        <button class="key" data-operator="-">−</button>
+
+        <button class="key key-bottom" data-operator="*">×</button>
+        <button class="key key-bottom" data-operator="/">/</button>
+        <button class="key key-wide clear" data-action="clear">AC</button>
+        <button class="key key-wide equals" data-action="equals">=</button>
+      </div>
+      <div class="side-pill" aria-hidden="true"></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
 </body>
 </html>
